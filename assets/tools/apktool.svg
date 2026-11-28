@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 107 30" width="107" height="30" role="img" aria-label="APKTool">
+  <rect x="0.5" y="0.5" width="106" height="29" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1" />
+  <rect x="1" y="1" width="28" height="28" fill="#141414" />
+  <line x1="29.5" y1="1" x2="29.5" y2="29" stroke="#242424" stroke-width="1" />
+  <rect x="1" y="1" width="2" height="2" fill="#4A4A4A" />
+  <rect x="104" y="27" width="2" height="2" fill="#4A4A4A" />
+  <g transform="translate(8, 8) scale(0.875)"><polygon points="8,1.5 13.8,4.8 13.8,11.2 8,14.5 2.2,11.2 2.2,4.8" fill="none" stroke="#D0D0D0" stroke-width="1.2" /><path d="M2.2,4.8 L8,8 L13.8,4.8 M8,8 V14.5" fill="none" stroke="#777777" stroke-width="1.1" /></g>
+  <text x="39" y="19" fill="#D0D0D0" font-family="'Consolas','Courier New',ui-monospace,monospace" font-size="11.5" letter-spacing="0.35">APKTool</text>
+</svg>

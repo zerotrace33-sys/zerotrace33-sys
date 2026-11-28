@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 115 30" width="115" height="30" role="img" aria-label="Suricata">
+  <rect x="0.5" y="0.5" width="114" height="29" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1" />
+  <rect x="1" y="1" width="28" height="28" fill="#141414" />
+  <line x1="29.5" y1="1" x2="29.5" y2="29" stroke="#242424" stroke-width="1" />
+  <rect x="1" y="1" width="2" height="2" fill="#4A4A4A" />
+  <rect x="112" y="27" width="2" height="2" fill="#4A4A4A" />
+  <g transform="translate(8, 8) scale(0.875)"><path d="M8,1.5 L13.5,3.8 V8.2 C13.5,11.4 11,13.5 8,14.5 C5,13.5 2.5,11.4 2.5,8.2 V3.8 Z" fill="none" stroke="#D0D0D0" stroke-width="1.2" /><path d="M4.5,8.2 H6.3 L7.4,5.6 L8.8,10.4 L9.8,8.2 H11.5" fill="none" stroke="#D0D0D0" stroke-width="1.1" /></g>
+  <text x="39" y="19" fill="#D0D0D0" font-family="'Consolas','Courier New',ui-monospace,monospace" font-size="11.5" letter-spacing="0.35">Suricata</text>
+</svg>
