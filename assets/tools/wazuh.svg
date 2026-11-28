@@ -4,6 +4,6 @@
   <line x1="29.5" y1="1" x2="29.5" y2="29" stroke="#242424" stroke-width="1" />
   <rect x="1" y="1" width="2" height="2" fill="#4A4A4A" />
   <rect x="93" y="27" width="2" height="2" fill="#4A4A4A" />
-  <g transform="translate(8, 8) scale(0.875)"><rect x="1.5" y="2.5" width="13" height="9" fill="none" stroke="#D0D0D0" stroke-width="1.2" /><path d="M3,7.5 H5.5 L7,4.5 L8.8,9.8 L10.2,7.5 H13" fill="none" stroke="#D0D0D0" stroke-width="1.1" /><line x1="5.5" y1="13.5" x2="10.5" y2="13.5" stroke="#888888" stroke-width="1.3" /></g>
+  <svg x="6" y="6" width="18" height="18" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet"><path fill="#3585f8" d="M24 0C10.971 0 0 10.971 0 24s10.629 24 24 24 24-10.629 24-24S37.029 0 24 0m1.371 32.914-4.114-13.029-4.114 13.029h-3.086L8.571 14.743H12l3.771 12.343 3.772-12.343h3.086l3.77 12.343 3.772-12.343H33.6l-5.143 18.171zm10.971.343c-1.714 0-2.743-1.372-2.743-2.743 0-1.714 1.372-2.743 2.743-2.743 1.372 0 2.743 1.371 2.743 2.743s-1.028 2.743-2.743 2.743" /></svg>
   <text x="39" y="19" fill="#D0D0D0" font-family="'Consolas','Courier New',ui-monospace,monospace" font-size="11.5" letter-spacing="0.35">Wazuh</text>
 </svg>

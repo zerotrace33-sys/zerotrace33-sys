@@ -4,6 +4,6 @@
   <line x1="29.5" y1="1" x2="29.5" y2="29" stroke="#242424" stroke-width="1" />
   <rect x="1" y="1" width="2" height="2" fill="#4A4A4A" />
   <rect x="188" y="27" width="2" height="2" fill="#4A4A4A" />
-  <g transform="translate(8, 8) scale(0.583333)"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0Zm6.267 2.784L13.03 5.54l8.05-.179-8.05 3.333-2.154 2.688 5.007 9.038-1.536-1.605 1.645 3.456-4.937-5.527-6.268-6.28L2.77 12.11l.7-3.442 4.018-.261.823-4.06Z" fill="#D0D0D0" /></g>
+  <g transform="translate(7, 7) scale(0.666667)"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0Zm6.267 2.784L13.03 5.54l8.05-.179-8.05 3.333-2.154 2.688 5.007 9.038-1.536-1.605 1.645 3.456-4.937-5.527-6.268-6.28L2.77 12.11l.7-3.442 4.018-.261.823-4.06Z" fill="#15E0ED" /></g>
   <text x="39" y="19" fill="#D0D0D0" font-family="'Consolas','Courier New',ui-monospace,monospace" font-size="11.5" letter-spacing="0.35">Parrot Security OS</text>
 </svg>
